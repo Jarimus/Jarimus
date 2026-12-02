@@ -4,7 +4,7 @@
 * 🌱 I have been learning programming as a hobby since autumn 2024.
 * 👨‍🎓 [Boot.dev](https://www.boot.dev/u/jarimus) has been the best site for my journey.
 * 😁 I am especially interested in Python and Go.
-* 💪 I have delved into some React with the help of the awesome [Full Stack Open](https://fullstackopen.com/en/) (Up to part 8)
+* 💪 I have delved into some React with the help of the awesome [Full Stack Open](https://fullstackopen.com/en/) (Up to part 9)
 
 <p align="center">
   <a href='https://www.boot.dev/u/jarimus'>
